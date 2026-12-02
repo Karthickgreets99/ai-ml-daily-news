@@ -263,3 +263,4 @@
 {"date": "2026-11-28", "topic": "agent reliability", "summary": "Added a short note on applying AI/ML patterns to fintech, identity, or platform engineering.", "timestamp_utc": "2026-11-28T00:01:34.803635+00:00"}
 {"date": "2026-11-29", "topic": "distributed inference", "summary": "Recorded one production-minded architecture insight for scalable AI systems.", "timestamp_utc": "2026-11-29T22:39:58.027345+00:00"}
 {"date": "2026-12-01", "topic": "fraud detection ML", "summary": "Added a short note on applying AI/ML patterns to fintech, identity, or platform engineering.", "timestamp_utc": "2026-12-01T06:51:30.008045+00:00"}
+{"date": "2026-12-02", "topic": "identity verification AI", "summary": "Documented a lesson learned about evaluation, monitoring, or deployment tradeoffs.", "timestamp_utc": "2026-12-02T13:51:35.329689+00:00"}
