@@ -266,3 +266,4 @@
 {"date": "2026-12-02", "topic": "identity verification AI", "summary": "Documented a lesson learned about evaluation, monitoring, or deployment tradeoffs.", "timestamp_utc": "2026-12-02T13:51:35.329689+00:00"}
 {"date": "2026-12-03", "topic": "identity verification AI", "summary": "Documented a lesson learned about evaluation, monitoring, or deployment tradeoffs.", "timestamp_utc": "2026-12-03T18:08:12.860236+00:00"}
 {"date": "2026-12-04", "topic": "RAG quality", "summary": "Documented a lesson learned about evaluation, monitoring, or deployment tradeoffs.", "timestamp_utc": "2026-12-04T23:14:25.114017+00:00"}
+{"date": "2026-12-05", "topic": "fraud detection ML", "summary": "Recorded one production-minded architecture insight for scalable AI systems.", "timestamp_utc": "2026-12-05T22:41:43.995719+00:00"}
