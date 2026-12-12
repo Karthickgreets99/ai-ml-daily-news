@@ -3,6 +3,7 @@
 This repository is updated automatically once a day with a small, genuine AI/ML learning note.
 
 ## Latest activity
+- **2026-12-12** — distributed inference: Added a short note on applying AI/ML patterns to fintech, identity, or platform engineering.
 - **2026-12-11** — distributed inference: Added a short note on applying AI/ML patterns to fintech, identity, or platform engineering.
 - **2026-12-10** — payment risk modeling: Summarized one practical takeaway from an AI/ML paper and linked it to production systems.
 - **2026-12-09** — fraud detection ML: Captured one experiment idea for improving reliability, latency, or model quality.
@@ -16,7 +17,6 @@ This repository is updated automatically once a day with a small, genuine AI/ML 
 - **2026-11-29** — distributed inference: Recorded one production-minded architecture insight for scalable AI systems.
 - **2026-11-28** — agent reliability: Added a short note on applying AI/ML patterns to fintech, identity, or platform engineering.
 - **2026-11-27** — AI governance: Summarized one practical takeaway from an AI/ML paper and linked it to production systems.
-- **2026-11-26** — MLOps observability: Documented a lesson learned about evaluation, monitoring, or deployment tradeoffs.
 
 ## How it works
 - A GitHub Actions workflow runs on a daily schedule.
