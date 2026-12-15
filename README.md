@@ -3,6 +3,7 @@
 This repository is updated automatically once a day with a small, genuine AI/ML learning note.
 
 ## Latest activity
+- **2026-12-15** — RAG quality: Summarized one practical takeaway from an AI/ML paper and linked it to production systems.
 - **2026-12-14** — payment risk modeling: Added a short note on applying AI/ML patterns to fintech, identity, or platform engineering.
 - **2026-12-13** — feature engineering: Summarized one practical takeaway from an AI/ML paper and linked it to production systems.
 - **2026-12-12** — distributed inference: Added a short note on applying AI/ML patterns to fintech, identity, or platform engineering.
@@ -16,7 +17,6 @@ This repository is updated automatically once a day with a small, genuine AI/ML 
 - **2026-12-03** — identity verification AI: Documented a lesson learned about evaluation, monitoring, or deployment tradeoffs.
 - **2026-12-02** — identity verification AI: Documented a lesson learned about evaluation, monitoring, or deployment tradeoffs.
 - **2026-12-01** — fraud detection ML: Added a short note on applying AI/ML patterns to fintech, identity, or platform engineering.
-- **2026-11-29** — distributed inference: Recorded one production-minded architecture insight for scalable AI systems.
 
 ## How it works
 - A GitHub Actions workflow runs on a daily schedule.
