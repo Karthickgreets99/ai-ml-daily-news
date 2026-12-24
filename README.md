@@ -3,6 +3,7 @@
 This repository is updated automatically once a day with a small, genuine AI/ML learning note.
 
 ## Latest activity
+- **2026-12-24** — feature engineering: Captured one experiment idea for improving reliability, latency, or model quality.
 - **2026-12-23** — feature engineering: Recorded one production-minded architecture insight for scalable AI systems.
 - **2026-12-22** — LLM evaluation: Summarized one practical takeaway from an AI/ML paper and linked it to production systems.
 - **2026-12-21** — AI governance: Captured one experiment idea for improving reliability, latency, or model quality.
@@ -16,7 +17,6 @@ This repository is updated automatically once a day with a small, genuine AI/ML 
 - **2026-12-13** — feature engineering: Summarized one practical takeaway from an AI/ML paper and linked it to production systems.
 - **2026-12-12** — distributed inference: Added a short note on applying AI/ML patterns to fintech, identity, or platform engineering.
 - **2026-12-11** — distributed inference: Added a short note on applying AI/ML patterns to fintech, identity, or platform engineering.
-- **2026-12-10** — payment risk modeling: Summarized one practical takeaway from an AI/ML paper and linked it to production systems.
 
 ## How it works
 - A GitHub Actions workflow runs on a daily schedule.
