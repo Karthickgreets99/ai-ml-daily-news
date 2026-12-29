@@ -3,6 +3,7 @@
 This repository is updated automatically once a day with a small, genuine AI/ML learning note.
 
 ## Latest activity
+- **2026-12-29** — feature engineering: Added a short note on applying AI/ML patterns to fintech, identity, or platform engineering.
 - **2026-12-27** — identity verification AI: Captured one experiment idea for improving reliability, latency, or model quality.
 - **2026-12-26** — payment risk modeling: Captured one experiment idea for improving reliability, latency, or model quality.
 - **2026-12-25** — agent reliability: Summarized one practical takeaway from an AI/ML paper and linked it to production systems.
@@ -16,7 +17,6 @@ This repository is updated automatically once a day with a small, genuine AI/ML 
 - **2026-12-17** — RAG quality: Captured one experiment idea for improving reliability, latency, or model quality.
 - **2026-12-16** — feature engineering: Summarized one practical takeaway from an AI/ML paper and linked it to production systems.
 - **2026-12-15** — RAG quality: Summarized one practical takeaway from an AI/ML paper and linked it to production systems.
-- **2026-12-14** — payment risk modeling: Added a short note on applying AI/ML patterns to fintech, identity, or platform engineering.
 
 ## How it works
 - A GitHub Actions workflow runs on a daily schedule.
